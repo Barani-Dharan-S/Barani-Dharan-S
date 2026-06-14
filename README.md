@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Barani-Dharan-S
-- 👀 I’m interested in developing projects related to React JS
-- 🌱 I’m currently learning React JS in deep
+- 👀 I’m interested in developing projects related to Springboot/React
+- 🌱 I’m currently learning Springboot in deep
 - 📫 Reach me through Gmail: barani.dharans1108@gmail.com
 
 <!---
